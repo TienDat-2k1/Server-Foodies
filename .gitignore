@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Database
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite-journal
+
+# Backup and uploads
+database/backups/
+uploads/
+
+# Logs
+*.log
+logs/
+
+# System files
+.DS_Store
+Thumbs.db
